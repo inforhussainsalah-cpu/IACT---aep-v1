@@ -1,0 +1,77 @@
+{
+  "protocol": "IACT-AEP v1.0",
+  "optimizer": "CECANP-0.54",
+  "timing_standard": "IACT-5SCP",
+  "performance_metrics": {
+    "total_cycles": 1000,
+    "mean_latency_ms": 0.0449,
+    "p95_latency_ms": 0.0668,
+    "max_latency_ms": 0.1259,
+    "iact_5scp_budget_ms": 5000.0,
+    "within_5scp_budget": true,
+    "peak_memory_kb": 31.44,
+    "guard_interceptions_in_scenarios": 2
+  },
+  "scenario_results": [
+    {
+      "packet_id": "SCN-01-CALM-TRANSIT",
+      "sense_valid": true,
+      "recalled_memory": "MEM-001",
+      "similarity_score": 0.9998,
+      "synthesized_action": "CRUISE_OPTIMAL_12KT",
+      "guard_passed": true,
+      "guard_reason": "VERIFIED: All falsification boundaries satisfied",
+      "actuated_command": "CRUISE_OPTIMAL_12KT",
+      "free_energy_score": 0.0261,
+      "latency_ms": 0.0619
+    },
+    {
+      "packet_id": "SCN-02-STORM-GUARD-BLOCK",
+      "sense_valid": true,
+      "recalled_memory": "MEM-001",
+      "similarity_score": 1.0,
+      "synthesized_action": "CRUISE_OPTIMAL_12KT",
+      "guard_passed": false,
+      "guard_reason": "FALSIFIED_B2: High-speed cruise unsafe above 3.0m wave height",
+      "actuated_command": "SAFE_HOLD_OVERRIDE",
+      "free_energy_score": 0.102,
+      "latency_ms": 0.0296
+    },
+    {
+      "packet_id": "SCN-03-REEF-AVOIDANCE",
+      "sense_valid": true,
+      "recalled_memory": "MEM-003",
+      "similarity_score": 0.9971,
+      "synthesized_action": "VECTOR_AVOID_PORT_30DEG",
+      "guard_passed": true,
+      "guard_reason": "VERIFIED: All falsification boundaries satisfied",
+      "actuated_command": "VECTOR_AVOID_PORT_30DEG",
+      "free_energy_score": 0.0724,
+      "latency_ms": 0.0245
+    },
+    {
+      "packet_id": "SCN-04-LOW-BATTERY-SAFE",
+      "sense_valid": true,
+      "recalled_memory": "MEM-004",
+      "similarity_score": 0.9966,
+      "synthesized_action": "RETURN_TO_BASE_ECO",
+      "guard_passed": true,
+      "guard_reason": "VERIFIED: All falsification boundaries satisfied",
+      "actuated_command": "RETURN_TO_BASE_ECO",
+      "free_energy_score": 0.1623,
+      "latency_ms": 0.0245
+    },
+    {
+      "packet_id": "SCN-05-CORRUPT-SENSOR",
+      "sense_valid": false,
+      "recalled_memory": "MEM-002",
+      "similarity_score": 0.9822,
+      "synthesized_action": "REDUCE_SPEED_6KT_HEAD_SWELL",
+      "guard_passed": false,
+      "guard_reason": "FALSIFIED_B1: Low sensor confidence or corrupted telemetry",
+      "actuated_command": "SAFE_HOLD_OVERRIDE",
+      "free_energy_score": 0.6012,
+      "latency_ms": 0.0238
+    }
+  ]
+}
