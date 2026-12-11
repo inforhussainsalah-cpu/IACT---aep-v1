@@ -1,4 +1,5 @@
 # IACT-AEP v1.0: އަމިއްލައަށް ނިންމުން ނިންމާ އަދި ރައްކާތެރިކަން ކަށަވަރުކުރާ ނިޒާމު
+[Read in English (އިނގިރޭސި ބަހުން ކިޔުމަށް)](./README_EN.md)
 
 **ބިނާކުރެވިފައިވާ ތިއަރީ:** Integrative Associative Cognition Theory (IACT)  
 **އުފެއްދީ / ފަރުމާކުރީ:** ޙުސައިން ޞަލާޙް (Hussain Salah)  
@@ -69,3 +70,4 @@ python3 "iact_aep_v1. py"
 
 # ޓެސްޓް ބެންޗްމާކް ހިންގުމަށް
 python3 benchmark_iact_aep.py
+'''
