@@ -37,6 +37,8 @@ The **Integrative Associative Cognition Theory (IACT)** is a conceptual and appl
 * `Sample_packet_aep_v1.Jsona` — Example IACT-AEP v1.0 control packet demonstrating an autonomous cycle.
 * `benchmark_iact_aep.py` — 1,000-cycle latency, memory, and safety verification benchmark suite.
 * `benchmark_results.json` — Official empirical benchmark output report.
+* `marine_live_sim.py` — Live maritime telemetry simulation connecting to Open-Meteo APIs across Maldivian channels (Huvadhoo, Malé, and Equatorial channels).
+* `live_marine_sim_report.json` — Verification report from the live maritime telemetry simulation, including squall surge and sensor-fault guard interceptions.
 
 ---
 
