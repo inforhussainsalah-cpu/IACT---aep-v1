@@ -1,3 +1,5 @@
+![IACT Core CI](https://github.com/inforhussainsalah-cpu/IACT---aep-v1/actions/workflows/main.yml/badge.svg)
+
 # IACT-AEP v1.0 — Autonomous Engineering Interface Protocol
 
 [ދިވެހި ބަހުން ކިޔުމަށް (Read in Dhivehi)](./Readme.%20Md)
