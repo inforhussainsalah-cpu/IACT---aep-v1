@@ -1,0 +1,45 @@
+name: IACT Core CI
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  verify-algorithm:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: [ "3.10", "3.11", "3.12" ]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Verify IACT Core Algorithm, Unified AEP & Benchmarks
+        run: |
+          python3 iact_algorithm.py
+          python3 iact_aep_v1.py
+          python3 test_and_benchmark_iact.py
+
+      - name: Verify Package Build (if pyproject.toml exists)
+        if: matrix.python-version == '3.12'
+        run: |
+          if [ -f pyproject.toml ]; then
+            python3 -m pip install --upgrade pip build
+            python3 -m build
+          fi
+
+      - name: Verify FastAPI Module (if api.py exists)
+        if: matrix.python-version == '3.12'
+        run: |
+          if [ -f api.py ] && [ -f requirements.txt ]; then
+            python3 -m pip install -r requirements.txt
+            python3 -c "import api; print('FastAPI app loaded:', api.app.title)"
+          fi
