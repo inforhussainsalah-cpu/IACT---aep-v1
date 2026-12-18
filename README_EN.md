@@ -2,7 +2,7 @@
 
 # IACT-AEP v1.0 — Autonomous Engineering Interface Protocol
 
-[ދިވެހި ބަހުން ކިޔުމަށް (Read in Dhivehi)](./Readme.%20Md)
+[ދިވެހި ބަހުން ކިޔުމަށް (Read in Dhivehi)](./Readme.20%Md)
 
 **Framework:** Integrative Associative Cognition Theory (IACT)  
 **Architect / Author:** Hussain Salah (ޙުސައިން ޞަލާޙް)  
